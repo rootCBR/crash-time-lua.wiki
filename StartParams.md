@@ -63,7 +63,7 @@ For race modes: Number of laps that have to be completed.
 Type: `table`  
 Mandatory: yes  
 
-A table defining parameters for a maximum of 16 cars (minimum 1). Each item is a `CarParams` table with a `number` key starting at 0.
+A table defining parameters for a maximum of 16 cars (minimum 1). Each item is a `CarParams` table with a numeric key starting at 0.
 
 ## `CarParams.Car`
 
