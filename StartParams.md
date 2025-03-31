@@ -100,7 +100,7 @@ Index of the car color to be used.
 
 Type: `number`  
 Mandatory: no  
-Default: 0  
+Default: `0`  
 
 Car mode.
 
