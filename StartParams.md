@@ -63,4 +63,51 @@ For race modes: Number of laps that have to be completed.
 Type: `table`  
 Mandatory: yes  
 
-A table defining parameters for a maximum of 16 cars (minimum 1). Each item is a `Car` table with a `number` key starting at 0.
+A table defining parameters for a maximum of 16 cars (minimum 1). Each item is a `CarParams` table with a `number` key starting at 0.
+
+## `CarParams.Car`
+
+Type: `number`  
+Mandatory: no  
+Default: `1`  
+
+Index of the car to be used. Must match one of the IDs in the `automodelle` database table.
+
+## `CarParams.Color`
+
+Type: `number`  
+Mandatory: no  
+Default: depends on the car  
+
+Index of the car color to be used.
+
+### Valid values
+
+| Index | Car Color |
+| --- | --- |
+| 0 | Black |
+| 1 | White |
+| 2 | Silver |
+| 3 | Light Blue |
+| 4 | Dark Blue |
+| 5 | Red |
+| 6 | Dark Red |
+| 7 | Yellow |
+| 8 | Orange |
+| 9 | Green |
+
+## `CarParams.Mode`
+
+Type: `number`  
+Mandatory: no  
+Default: 0  
+
+Car mode.
+
+### Valid values
+
+| Index | Name |
+| --- | --- |
+| 0 | normal |
+| 1 | invisible |
+| 2 | idle |
